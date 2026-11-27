@@ -1,0 +1,6 @@
+numpy
+scipy
+pillow
+edge-tts
+# 可选：图生视频 wan_i2v.py
+# gradio_client
